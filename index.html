@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal de Programas</title>
+  <link rel="stylesheet" href="styles/menu.css">
+</head>
+<body>
+  <h1>Portal de Programas</h1>
+  
+  <div class="menu">
+    <button onclick="cargar('calculadora.html')">CALCULADORA</button>
+    <button onclick="cargar('empleados.html')">EMPLEADOS</button>
+    <button onclick="cargar('cuadrado.html')">CUADRADO</button>
+    <!-- mejor usar un onclick que llame a la función de inicio -->
+    <button onclick="inicio()">INICIO</button>
+  </div>
+  
+  <!-- Recuadro donde se carga el programa -->
+  <iframe id="visor"></iframe>
+  
+  <!-- CORRECTO: carga el archivo externo -->
+  <script src="js/menu.js" defer></script>
+</body>
+</html>
